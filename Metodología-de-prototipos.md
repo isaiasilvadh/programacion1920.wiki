@@ -2,6 +2,7 @@ Metodología de prototipos
 - El paradigma de construcción de prototipos comienza con la recolección de requisitos.
 - El desarrollador y el cliente encuentran y definen los objetos globales del software.
 - Identifican los requisitos conocidos y las áreas del esquema en donde es obligatoria mas definición, entonces aparece un diseño rápido
+
 ![](http://marich.blogspot.es/media/cache/resolve/media/files/01/109/382/2016/03/prototipos.jpeg)
 Etapas
 
